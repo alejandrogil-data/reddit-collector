@@ -1,0 +1,32 @@
+# ============================================================
+#  Reddit Collector - configuration
+#  Edit this file only. No code changes needed.
+#  Lines starting with # are comments.
+# ============================================================
+
+# 1) Reddit API credentials (see README.md, step 1)
+client_id = PASTE_YOUR_CLIENT_ID_HERE
+client_secret = PASTE_YOUR_CLIENT_SECRET_HERE
+user_agent = windows:reddit-collector:v1.0 (market research tool)
+
+# 2) Subreddits to collect, separated by commas (with or without "r/")
+subreddits = candles, Soapmaking, Etsy
+
+# 3) Time range for "top" posts: month | year | all   (also: day, week)
+time_range = month
+
+# 4) How much to collect
+posts_per_subreddit = 250
+comments_per_post = 50
+
+# 5) Where to save everything (folder is created if it does not exist)
+output_folder = output
+
+# 6) Politeness: pauses between requests, in seconds
+delay_seconds = 2
+image_delay_seconds = 0.5
+max_retries = 5
+
+# 7) Images
+download_images = yes
+download_thumbnails = yes
